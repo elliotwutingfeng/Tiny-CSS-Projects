@@ -128,5 +128,13 @@ a:focus {
     opacity: 1;
     transform: translateY(0);
   }
+  
+  section:focus-within div {
+    transition-duration: 0ms;
+  }
+
+  section:focus-within div > * {
+    transition-duration: 0ms;
+  }
 
 }
